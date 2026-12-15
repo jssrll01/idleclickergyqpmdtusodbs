@@ -198,3 +198,4 @@ textarea.field{padding:var(--s-3);min-height:140px;resize:none;font-family:ui-mo
 .steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--text-dim)}
 .share-row{display:flex;flex-direction:column;gap:6px;padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
 .share-row:last-child{border-bottom:0}
+.select-list.float{position:fixed;right:auto;margin:0;z-index:300;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;user-select:none}
