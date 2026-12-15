@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Idle Clicker">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11233f"/><stop offset="1" stop-color="#060d1a"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+<linearGradient id="coin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3cd73"/><stop offset="1" stop-color="#b98a26"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<rect x="114" y="320" width="76" height="90" rx="16" fill="url(#bar)"/>
+<rect x="218" y="260" width="76" height="150" rx="16" fill="url(#bar)"/>
+<rect x="322" y="195" width="76" height="215" rx="16" fill="url(#bar)"/>
+<rect x="98" y="420" width="316" height="8" rx="4" fill="#e8b64c"/>
+<circle cx="360" cy="128" r="50" fill="url(#coin)"/>
+<circle cx="360" cy="128" r="37" fill="none" stroke="#966c18" stroke-width="6"/>
+<path d="M343 142 L360 122 L377 142" fill="none" stroke="#0a1628" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

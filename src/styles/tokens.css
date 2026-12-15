@@ -1,0 +1,29 @@
+:root{
+  color-scheme:dark;
+  --navy-950:#060d1a;--navy-900:#0a1628;--navy-850:#0d1b31;--navy-800:#11233f;--navy-700:#1a3050;--navy-600:#25406a;
+  --text:#e9eff9;--text-dim:#a3b3cf;--text-mute:#70829f;
+  --line:rgba(152,178,216,.12);--line-strong:rgba(152,178,216,.24);
+  --accent:#10b981;--accent-hi:#34d399;--accent-lo:#059669;--accent-ink:#03241a;
+  --accent-soft:rgba(16,185,129,.14);--accent-line:rgba(16,185,129,.4);
+  --gold:#e8b64c;--gold-lo:#b98a26;--gold-ink:#2a1d03;--gold-soft:rgba(232,182,76,.14);--gold-line:rgba(232,182,76,.4);
+  --danger:#ef4d4d;--danger-soft:rgba(239,77,77,.14);--danger-line:rgba(239,77,77,.38);
+  --grad-surface:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,0));
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:20px;--s-6:24px;--s-8:32px;--s-10:40px;
+  --r-sm:8px;--r-md:12px;--r-lg:16px;--r-xl:22px;--r-full:999px;
+  --sh-1:0 1px 2px rgba(0,0,0,.35);--sh-2:0 6px 18px rgba(0,0,0,.35);--sh-3:0 16px 40px rgba(0,0,0,.5);
+  --font-display:'Sora','Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --fs-xs:11px;--fs-sm:13px;--fs-md:15px;--fs-lg:18px;--fs-xl:24px;--fs-2xl:32px;--fs-3xl:40px;
+  --m:1;
+  --t-fast:calc(120ms * var(--m));--t:calc(220ms * var(--m));--t-slow:calc(420ms * var(--m));
+  --ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);
+  --sat:env(safe-area-inset-top,0px);--sar:env(safe-area-inset-right,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);
+  --nav-h:64px;--pad:var(--s-4);--gap:var(--s-3);
+  --z-top:30;--z-nav:40;--z-sheet:80;--z-toast:100;
+}
+[data-accent="teal"]{--accent:#14b8a6;--accent-hi:#2dd4bf;--accent-lo:#0d9488;--accent-ink:#03211e;--accent-soft:rgba(20,184,166,.14);--accent-line:rgba(20,184,166,.4)}
+[data-accent="lime"]{--accent:#84cc16;--accent-hi:#a3e635;--accent-lo:#65a30d;--accent-ink:#1a2503;--accent-soft:rgba(132,204,22,.14);--accent-line:rgba(132,204,22,.4)}
+[data-accent="cyan"]{--accent:#06b6d4;--accent-hi:#22d3ee;--accent-lo:#0891b2;--accent-ink:#031f26;--accent-soft:rgba(6,182,212,.14);--accent-line:rgba(6,182,212,.4)}
+[data-motion="off"]{--m:0}
+[data-motion="reduced"]{--m:.5}
+[data-density="compact"]{--pad:var(--s-3);--gap:var(--s-2)}
